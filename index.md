@@ -26,7 +26,7 @@ My current research interests are:
 
 - Assistant Professor, Indian Institute of Technology Kharagpur, May 2018-present
 - Assistant Professor, Indian Institute of Technology Goa, December 2017-May 2018
-- Postdoctoral Fellow, [Electrical & Computer Engineering](https://www.ualberta.ca/electrical-computer-engineering), [University of Alberta](https://www.ualberta.ca/), Canada, January 2015-December 2018.
+- Postdoctoral Fellow, [Electrical & Computer Engineering](https://www.ualberta.ca/electrical-computer-engineering), [University of Alberta](https://www.ualberta.ca/), Canada, January 2015-December 2017.
 
 ---
 

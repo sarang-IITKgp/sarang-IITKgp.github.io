@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Research.md",
+                "file": "Teaching.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Research"
+              "title": "Teaching"
             }
           },
           {
@@ -58,7 +58,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -178,36 +180,39 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "webpage-html-export:Export Vault to HTML": false,
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "webpage-html-export:Export Vault to HTML": false
+      "webpage-html-export:Export as HTML": false
     }
   },
   "active": "3eeb788fd2452def",
   "lastOpenFiles": [
-    "index.md",
-    "Resources.md",
-    "Teaching.md",
     "Research.md",
+    "Teaching.md",
+    "lib/media/external-link.svg",
+    "lib/fonts/InterVariable-Italic.woff2",
+    "lib/fonts/InterVariable.woff2",
+    "lib/fonts/flow-circular.woff2",
+    "lib/fonts/SourceCodePro-BoldItalic.ttf",
+    "lib/fonts/SourceCodePro-Bold.ttf",
+    "lib/fonts/SourceCodePro-Italic.ttf",
+    "lib/fonts/SourceCodePro-Regular.ttf",
+    "Resources.md",
+    "index.md",
+    "Overview.canvas",
     "Research_details.md",
     "Research_team.md",
     "().md",
     "Research_details.html",
     "research_details.html",
     "Teaching.html",
-    "Resources.html",
-    "Research.html",
-    "index.html",
     "files/project_area_theory+technology+applications.png",
-    "Overview.canvas",
-    "Overview.html",
-    "lib/search-index.json",
-    "lib/styles/main-styles.css",
-    "lib/styles/global-variable-styles.css",
     "lib/media/favicon.png",
     "files/cherenkov_si-si02_loss=0pt1-betax=0pt1-different-frequency_velocity_cbar.png",
     "files/led_control_2frames.gif",
@@ -216,7 +221,6 @@
     "files/Overview.png",
     "files/cherenkov_Si-Si02_loss=0pt1-betax=0pt1-different-frequency_velocity_cbar.png",
     "files/research_profile.jpeg",
-    "files/project_area_theory+technology.png",
     "Resources.md.md",
     "Index.md"
   ]

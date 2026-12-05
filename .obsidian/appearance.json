@@ -1,4 +1,5 @@
 {
   "theme": "moonstone",
-  "cssTheme": "Adrenaline"
+  "cssTheme": "Adrenaline",
+  "showRibbon": true
 }
