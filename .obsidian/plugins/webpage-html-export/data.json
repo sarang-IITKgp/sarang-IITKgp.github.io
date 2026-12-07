@@ -10,8 +10,13 @@
     "postProcess": true,
     "displayProgress": true,
     "inlineHTML": false,
-    "exportPath": "",
-    "filesToExport": [],
+    "exportPath": "/home/office/Documents/Github/sarang-IITKgp.github.io",
+    "filesToExport": [
+      "index.md",
+      "Research.md",
+      "Resources.md",
+      "Teaching.md"
+    ],
     "useFallbackRenderer": false,
     "addBodyClasses": true,
     "addMathjaxStyles": true,
@@ -214,7 +219,9 @@
     "siteName": "sarang-IITKgp.github.io",
     "iconEmojiStyle": "Native",
     "exportRoot": "",
-    "includePluginCss": [],
+    "includePluginCss": [
+      "advanced-canvas"
+    ],
     "includeStyleCssIds": [],
     "autoDisposeWebpages": true
   },
@@ -223,8 +230,8 @@
   "rssDateProperty": "date",
   "onlyExportModified": true,
   "deleteOldFiles": true,
-  "exportPreset": "documents",
-  "openAfterExport": false,
+  "exportPreset": "online",
+  "openAfterExport": true,
   "filePickerBlacklist": [
     "(^|\\/)node_modules\\/",
     "(^|\\/)dist\\/",
